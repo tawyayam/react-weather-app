@@ -19,6 +19,10 @@ It supports **multi-language (English/Arabic)**
 
 ---
 
+Live demo: https://willowy-granita-ed90c4.netlify.app/
+
+---
+
 ## API Key Setup
 
 This project requires an API key from OpenWeather API.
